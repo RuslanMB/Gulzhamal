@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Диетолог GREENLEAF_FAMILY – Гульжамал</title>
+  <!-- Подключение иконок -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body { font-family: 'Segoe UI', sans-serif; margin: 0; padding: 0; color: #333; background-color: #f7f7f7; }
+    header { background: #4CAF50; color: white; padding: 40px 20px; }
+    .header-content { display: flex; align-items: center; justify-content: center; gap: 30px; }
+    .portrait { width: 220px; height: 260px; object-fit: cover; border-radius: 3px; border: 1px solid #fff; }
+    .header-text h1 { margin: 0; font-size: 32px; }
+    .header-text p { margin: 5px 0 0; font-size: 18px; }
+    nav { background-color: #3e8e41; padding: 10px; text-align: center; }
+    nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    section { padding: 40px 20px; max-width: 900px; margin: auto; }
+    .about, .services, .products, .reviews, .contact { background: white; margin-bottom: 30px; border-radius: 10px; padding: 30px; box-shadow: 0 0 10px rgba(0,0,0,0.05); }
+    h2 { color: #4CAF50; }
+    .products ul { list-style: none; padding-left: 0; }
+    .products li::before { content: "•"; color: #4CAF50; margin-right: 10px; }
+    .center-img { display: block; margin: 0 auto 20px; max-width: 100%; border-radius: 10px; }
+    .reviews blockquote { border-left: 4px solid #4CAF50; padding-left: 20px; margin: 20px 0; font-style: italic; }
+    form { display: flex; flex-direction: column; }
+    input, textarea { padding: 10px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 5px; font-size: 16px; }
+    button { padding: 12px; background-color: #4CAF50; border: none; color: white; font-size: 16px; cursor: pointer; border-radius: 5px; }
+    button:hover { background-color: #45a049; }
+    footer { background-color: #333; color: white; text-align: center; padding: 20px; }
+    @media (max-width: 600px) {
+      .header-content { flex-direction: column; }
+      .portrait { width: 100px; height: 133px; }
+      .header-text h1 { font-size: 28px; }
+    }
+
+    .products-gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .product-item {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 0 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+      max-width: 260px;
+      text-align: center;
+    }
+
+    .product-img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .product-desc {
+      padding: 15px;
+      font-size: 14px;
+      color: #333;
+    }
+
+    .product-desc strong {
+      color: #4CAF50;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .product-desc a {
+      color: #3e8e41;
+      text-decoration: none;
+    }
+
+    .product-desc a:hover {
+      text-decoration: underline;
+    }
+
+    /* Контактная информация */
+    .contact-info p {
+      font-size: 18px;
+      margin: 10px 0;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .contact-info i {
+      color: #4CAF50;
+      min-width: 24px;
+      font-size: 20px;
+    }
+
+    .contact-info a {
+      color: #3e8e41;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .contact-info a:hover {
+      text-decoration: underline;
+    }
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <img src="C:\Users\da-musin\Desktop\Gulzhamal site\Untitled.png" alt="Гульжамал — диетолог" class="portrait">
+      <div class="header-text">
+        <h1>Гульжамал — Ваш персональный диетолог HERBALIFE GREENLEAF FAMILY</h1>
+        <p>Помогаю похудеть, оздоровиться и обрести энергию с помощью натуральных продуктов</p>
+      </div>
+    </div>
+  </header>
+
+  <section id="products" class="products">
+    <h2>Продукция GREENLEAF FAMILY HERBALIFE</h2>
+    <div class="products-gallery">
+      <div class="product-item">
+        <img src="C:\Users\da-musin\Desktop\Gulzhamal site\Untitled1.jpg" alt="Formula 1 Shake" class="product-img">
+        <div class="product-desc">
+          <strong>Formula 1 Meal Replacement Shake</strong><br>
+          Самопенящееся очищающее молочко с аминокислотами, витамины и минералы.  
+          <a href="https://greenleaf-global.com/shop/point_products/staraya-produkciya/sealuxe-samopenyasheesya-ochishayushee-molochko-s-aminokislotami/" target="_blank">Подробнее на сайте</a>
+        </div>
+      </div>
+      <div class="product-item">
+        <img src="C:\Users\da-musin\Desktop\Gulzhamal site\Capture2.jpg" alt="Herbal Tea Concentrate" class="product-img">
+        <div class="product-desc">
+          <strong>Herbal Tea Concentrate</strong><br>
+          Низкокалорийный чай, поддерживающий метаболизм и уровень энергии.  
+          <a href="https://www.herbalife.com" target="_blank">Подробнее на сайте</a>
+        </div>
+      </div>
+      <div class="product-item">
+        <img src="C:\Users\da-musin\Desktop\Gulzhamal site\Capture3.jpg" alt="Herbal Aloe Concentrate" class="product-img">
+        <div class="product-desc">
+          <strong>Herbal Aloe Concentrate</strong><br>
+          Концентрат алоэ для поддержки пищеварения и гидратации.  
+          <a href="https://www.herbalife.com" target="_blank">Подробнее на сайте</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Контакты -->
+  <section id="contacts" class="contact">
+    <h2>Связаться со мной</h2>
+    <div class="contact-info">
+      <p><i class="fab fa-instagram"></i> <a href="https://www.instagram.com/guljamal_elekenova/" target="_blank">Instagram</a></p>
+      <p><i class="fab fa-facebook-f"></i> <a href="https://www.facebook.com/ваш_профиль" target="_blank">Facebook</a></p>
+      <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/+7 701 485 4075" target="_blank">WhatsApp: +7 701 485 4075</a></p>
+      <p><i class="fas fa-envelope"></i> <a href="mailto:elekenova75@list.ru">elekenova75@list.ru</a></p>
+      <p><i class="fas fa-map-marker-alt"></i> Азаттык 67 А г. Атырау, Казахстан</p>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Гульжамал – персональный диетолог Herbalife. Все права защищены.
+  </footer>
+</body>
+</html>
